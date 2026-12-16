@@ -1,13 +1,15 @@
-# Hi there, I'm Swastik Samal 👋
+<h1 align="center">Hi there, I'm Swastik Samal 👋</h1>
 
-\<div align="center">   \<img src="./pixel-profile-github-heatmap.svg" width="260" alt="Animated Profile"/>
+<p align="center">
+  <img src="./pixel-profile-sharp.svg" width="260" alt="Animated Profile" />
+</p>
 
-&#x20; \<h2>Backend Developer | System Design Enthusiast\</h2>
+<h3 align="center">Backend Developer | System Design Enthusiast</h3>
+<p align="center">Building scalable systems, one API at a time.</p>
 
-&#x20; \<p>Building scalable systems, one API at a time.\</p>
-
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=SwastikSamalReseapro&color=26a641&style=flat-square&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=SwastikSamalReseapro\&color=26a641\&style=flat-square\&label=PROFILE+VIEWS)" alt="Profile Views"/>
-\</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SwastikSamalReseapro&amp;color=26a641&amp;style=flat-square&amp;label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
 
 ---
 
@@ -23,37 +25,37 @@
 
 ### Languages & Frameworks
 
-
-
-\
-
+![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=for-the-badge&logo=javascript)
+![Node.js](https://img.shields.io/badge/Node.js-161b22?style=for-the-badge&logo=nodedotjs)
+![Express.js](https://img.shields.io/badge/Express.js-161b22?style=for-the-badge&logo=express)
+![Python](https://img.shields.io/badge/Python-161b22?style=for-the-badge&logo=python)
 
 ### Database & Authentication
 
-
-
-\
-
+![MySQL](https://img.shields.io/badge/MySQL-161b22?style=for-the-badge&logo=mysql)
+![JWT](https://img.shields.io/badge/JWT-161b22?style=for-the-badge&logo=jsonwebtokens)
+![OAuth](https://img.shields.io/badge/OAuth_2.0-161b22?style=for-the-badge)
+![Zod](https://img.shields.io/badge/Zod-161b22?style=for-the-badge&logo=zod)
 
 ### Development Tools
 
-
-
-\
-
+![Git](https://img.shields.io/badge/Git-161b22?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github)
+![Postman](https://img.shields.io/badge/Postman-161b22?style=for-the-badge&logo=postman)
+![VS Code](https://img.shields.io/badge/VS_Code-161b22?style=for-the-badge&logo=visualstudiocode)
 
 ---
 
 ## 🏗️ Engineering Focus
 
-| Domain               | Focus Area                              |
-| -------------------- | --------------------------------------- |
-| Backend Engineering  | REST APIs, service architecture         |
-| System Design        | Distributed systems, microservices      |
-| Database Engineering | Schema design, indexing, optimization   |
-| Security             | Authentication, authorization, RBAC     |
-| Integration          | OAuth, third-party APIs                 |
-| Code Quality         | Modularity, validation, maintainability |
+| Domain | Focus Area |
+| --- | --- |
+| Backend Engineering | REST APIs, service architecture |
+| System Design | Distributed systems, microservices |
+| Database Engineering | Schema design, indexing, optimization |
+| Security | Authentication, authorization, RBAC |
+| Integration | OAuth, third-party APIs |
+| Code Quality | Modularity, validation, maintainability |
 
 ## 🚀 Currently Building
 
@@ -76,20 +78,11 @@
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=SwastikSamalReseapro&show_icons=true&theme=github_dark&hide_border=true&title_color=39d353&icon_color=39d353](https://github-readme-stats.vercel.app/api?username=SwastikSamalReseapro\&show_icons=true\&theme=github_dark\&hide_border=true\&title_color=39d353\&icon_color=39d353)" alt="GitHub Stats"/>
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SwastikSamalReseapro&layout=compact&theme=github_dark&hide_border=true&title_color=39d353](https://github-readme-stats.vercel.app/api/top-langs/?username=SwastikSamalReseapro\&layout=compact\&theme=github_dark\&hide_border=true\&title_color=39d353)" alt="Top Languages"/>
-\</div>
+![Commit Activity](./commit-stats.svg)
 
-\<div align="center">
-&#x20; \<img width="75%" src="[https://streak-stats.demolab.com?user=SwastikSamalReseapro&theme=github-dark-blue&hide_border=true&ring=39D353&fire=39D353&currStreakLabel=39D353](https://streak-stats.demolab.com?user=SwastikSamalReseapro\&theme=github-dark-blue\&hide_border=true\&ring=39D353\&fire=39D353\&currStreakLabel=39D353)" alt="GitHub Streak"/>
-\</div>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SwastikSamalReseapro&layout=compact&theme=github_dark&hide_border=true&title_color=39d353)
 
-## 📈 Contribution Activity
-
-\<div align="center">
-&#x20; \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=SwastikSamalReseapro&bg_color=0d1117&color=39d353&line=26a641&point=39d353&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=SwastikSamalReseapro\&bg_color=0d1117\&color=39d353\&line=26a641\&point=39d353\&area=true\&hide_border=true)" alt="Contribution Graph"/>
-\</div>
+![GitHub Streak](https://streak-stats.demolab.com?user=SwastikSamalReseapro&theme=github-dark-blue&hide_border=true&ring=39D353&fire=39D353&currStreakLabel=39D353)
 
 ---
 
@@ -97,13 +90,10 @@
 
 > Design before development. Security before deployment. Scalability before complexity.
 
-\<div align="center">
-&#x20; \<code>Database → Architecture → Module → API → Testing → Deployment\</code>
-\</div>
+`Database → Architecture → Module → API → Testing → Deployment`
 
 ---
 
-\<div align="center">
-&#x20; \<h3>Keep Learning. Keep Building. Keep Improving.\</h3>
-&#x20; \<p>Made with code, curiosity and consistency.\</p>
-\</div>
+### Keep Learning. Keep Building. Keep Improving.
+
+Made with code, curiosity and consistency.
